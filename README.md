@@ -290,19 +290,6 @@ Mostra, por tipo de chamada (`mensagem`, `diagnostico`, `resumo`): total, taxa d
 
 ---
 
-## Próximos passos
-
-- [x] Refatoração da integração com IA (arquitetura em camadas, OpenAI, testes e observabilidade)
-- [ ] Imagens em todos os módulos (patologias, testes, exercícios, anatomia)
-- [ ] Módulo de IA Diagnóstica descreve o paciente e a IA sugere diagnósticos prováveis
-- [ ] IA sugerindo patologias prováveis através de uma anamnese
-- [ ] Histórico de simulações com estatísticas de acertos e evolução
-- [ ] Resumo clínico em segundo plano (tarefa assíncrona) para reduzir a latência
-- [ ] Cache compartilhado (Redis) para o limite de requisições em produção
-- [ ] Deploy
-
----
-
 ## Autor
 
 **Daniel Donizeti**
